@@ -1,0 +1,25 @@
+# Docker image archives
+*.tar
+
+# AWS private keys
+*.pem
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Python virtual environments
+venv/
+.venv/
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# System files
+.DS_Store
